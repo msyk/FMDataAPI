@@ -109,6 +109,7 @@
       "symfony/flex": true
     },
     "policy": {
+      "advisories": false,
       "cooldown": {
         "period": "8 days"
       }
